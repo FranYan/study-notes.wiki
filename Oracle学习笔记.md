@@ -70,8 +70,8 @@ CREATE TEMPORARY TABLESPACE TEMP01 TEMPFILE '/data/app/oracle/oradata/orcl/tmple
 
 参考链接：
 
-https://blog.csdn.net/gao88690934/article/details/120438953
+[Oracle创建用户](https://blog.csdn.net/gao88690934/article/details/120438953)
 
-https://blog.csdn.net/JiaLingDeKrabs/article/details/103850841?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522166539786616800192286472%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=166539786616800192286472&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-1-103850841-null-null.142^v52^control,201^v3^add_ask&utm_term=%E8%A1%A8%E7%A9%BA%E9%97%B4&spm=1018.2226.3001.4187
+[Oracle表空间概念](https://blog.csdn.net/JiaLingDeKrabs/article/details/103850841?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522166539786616800192286472%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=166539786616800192286472&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-1-103850841-null-null.142^v52^control,201^v3^add_ask&utm_term=%E8%A1%A8%E7%A9%BA%E9%97%B4&spm=1018.2226.3001.4187)
 
-https://blog.csdn.net/dreamsigel/article/details/124747560
+[Oracle创建PDB数据库](https://blog.csdn.net/dreamsigel/article/details/124747560)
