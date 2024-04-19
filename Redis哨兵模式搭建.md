@@ -123,4 +123,4 @@ info sentinel
 ```
 
 参考文档：
-https://cloud.tencent.com/developer/article/2124382
+[redis集群搭建(非常详细,适合新手)_redis哨兵模式两主多从](https://cloud.tencent.com/developer/article/2124382)
